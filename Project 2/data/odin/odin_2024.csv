@@ -1,0 +1,202 @@
+Year,Rank,Country code,Country,Region Code,Region,Overall,Coverage,Openness
+2024,1,MYS,Malaysia,ASE,South-Eastern Asia,90,79,99
+2024,1,POL,Poland,EUE,Eastern Europe,90,82,97
+2024,1,SGP,Singapore,ASE,South-Eastern Asia,90,84,95
+2024,4,DNK,Denmark,EUN,Northern Europe,89,83,94
+2024,4,FIN,Finland,EUN,Northern Europe,89,82,95
+2024,4,NOR,Norway,EUN,Northern Europe,89,80,96
+2024,7,HKG,"Hong Kong SAR, China",ASF,Eastern Asia,88,81,93
+2024,8,SVN,Slovenia,EUZ,Southern Europe,86,74,96
+2024,9,ARE,United Arab Emirates,ASW,Western Asia,85,74,95
+2024,10,OMN,Oman,ASW,Western Asia,84,70,97
+2024,11,MNG,Mongolia,ASF,Eastern Asia,83,77,89
+2024,11,PRT,Portugal,EUZ,Southern Europe,83,71,93
+2024,11,SWE,Sweden,EUN,Northern Europe,83,78,86
+2024,11,UZB,Uzbekistan,ASC,Central Asia,83,78,87
+2024,15,NLD,Netherlands,EUW,Western Europe,82,70,92
+2024,16,ROU,Romania,EUE,Eastern Europe,81,78,84
+2024,17,EST,Estonia,EUN,Northern Europe,79,66,89
+2024,17,DEU,Germany,EUW,Western Europe,79,71,86
+2024,17,LVA,Latvia,EUN,Northern Europe,79,65,90
+2024,17,MDA,Moldova,EUE,Eastern Europe,79,67,88
+2024,21,CAN,Canada,AMN,North America,78,77,80
+2024,21,HUN,Hungary,EUE,Eastern Europe,78,68,87
+2024,21,USA,United States,AMN,North America,78,70,85
+2024,24,AUS,Australia,OAZ,Australia and New Zealand,77,66,86
+2024,24,BFA,Burkina Faso,AFW,Western Africa,77,67,85
+2024,24,IRL,Ireland,EUN,Northern Europe,77,60,91
+2024,24,MAR,Morocco,AFN,Northern Africa,77,65,87
+2024,24,ESP,Spain,EUZ,Southern Europe,77,78,77
+2024,29,ITA,Italy,EUZ,Southern Europe,76,73,78
+2024,29,MEX,Mexico,AMM,Central America,76,72,80
+2024,29,NZL,New Zealand,OAZ,Australia and New Zealand,76,66,85
+2024,29,SVK,Slovakia,EUE,Eastern Europe,76,64,85
+2024,33,GEO,Georgia,ASW,Western Asia,75,68,81
+2024,33,KOR,"Korea, Rep.",ASF,Eastern Asia,75,58,88
+2024,33,PSE,Palestine,ASW,Western Asia,75,72,77
+2024,33,SEN,Senegal,AFW,Western Africa,75,60,88
+2024,37,ISL,Iceland,EUN,Northern Europe,74,56,89
+2024,37,IDN,Indonesia,ASE,South-Eastern Asia,74,71,76
+2024,37,ISR,Israel,ASW,Western Asia,74,64,83
+2024,37,LTU,Lithuania,EUN,Northern Europe,74,72,76
+2024,37,PHL,Philippines,ASE,South-Eastern Asia,74,69,79
+2024,42,BGR,Bulgaria,EUE,Eastern Europe,73,67,78
+2024,42,SAU,The Kingdom of Saudi Arabia,ASW,Western Asia,73,66,80
+2024,44,AUT,Austria,EUW,Western Europe,72,65,77
+2024,44,JOR,Jordan,ASW,Western Asia,72,62,81
+2024,44,KAZ,Kazakhstan,ASC,Central Asia,72,74,70
+2024,44,SRB,Serbia,EUZ,Southern Europe,72,64,80
+2024,48,JPN,Japan,ASF,Eastern Asia,71,67,76
+2024,49,GBR,United Kingdom,EUN,Northern Europe,70,61,78
+2024,50,BRA,Brazil,AMZ,South America,69,71,67
+2024,50,LIE,Liechtenstein,EUW,Western Europe,69,52,80
+2024,52,CHL,Chile,AMZ,South America,67,70,65
+2024,52,COL,Colombia,AMZ,South America,67,68,65
+2024,52,CRI,Costa Rica,AMM,Central America,67,67,67
+2024,52,NER,Niger,AFW,Western Africa,67,52,79
+2024,52,MKD,North Macedonia,EUZ,Southern Europe,67,70,65
+2024,57,BHR,Bahrain,ASW,Western Asia,66,63,69
+2024,57,BDI,Burundi,AFE,Eastern Africa,66,51,77
+2024,57,CHE,Switzerland,EUW,Western Europe,66,70,64
+2024,57,TWN,Taiwan,ASF,Eastern Asia,66,58,72
+2024,61,CMR,Cameroon,AFM,Middle Africa,65,53,75
+2024,61,ECU,Ecuador,AMZ,South America,65,62,67
+2024,61,LUX,Luxembourg,EUW,Western Europe,65,54,75
+2024,61,PRY,Paraguay,AMZ,South America,65,57,72
+2024,65,THA,Thailand,ASE,South-Eastern Asia,64,64,64
+2024,65,TUR,Türkiye,ASW,Western Asia,64,70,59
+2024,65,UKR,Ukraine,EUE,Eastern Europe,64,62,65
+2024,68,CZE,Czech Republic,EUE,Eastern Europe,63,58,67
+2024,68,FRA,France,EUW,Western Europe,63,53,71
+2024,68,GRL,Greenland,AMN,North America,63,49,74
+2024,68,PER,Peru,AMZ,South America,63,64,62
+2024,72,CIV,Cote d'Ivoire,AFW,Western Africa,62,43,79
+2024,72,DOM,Dominican Republic,AMC,Caribbean,62,67,59
+2024,72,MLT,Malta,EUZ,Southern Europe,62,53,68
+2024,72,PAN,Panama,AMM,Central America,62,58,65
+2024,72,RUS,Russian Federation,EUE,Eastern Europe,62,59,64
+2024,72,SUR,Suriname,AMZ,South America,62,55,68
+2024,78,ARM,Armenia,ASW,Western Asia,61,63,59
+2024,78,AZE,Azerbaijan,ASW,Western Asia,61,62,61
+2024,78,BRN,Brunei Darussalam,ASE,South-Eastern Asia,61,55,67
+2024,78,CAF,Central African Republic,AFM,Middle Africa,61,41,77
+2024,78,KEN,Kenya,AFE,Eastern Africa,61,61,62
+2024,83,HRV,Croatia,EUZ,Southern Europe,60,58,63
+2024,83,JAM,Jamaica,AMC,Caribbean,60,48,71
+2024,83,RWA,Rwanda,AFE,Eastern Africa,60,53,66
+2024,83,TUN,Tunisia,AFN,Northern Africa,60,48,70
+2024,87,AND,Andorra,EUZ,Southern Europe,59,51,65
+2024,87,ARG,Argentina,AMZ,South America,59,62,57
+2024,87,BEN,Benin,AFW,Western Africa,59,53,64
+2024,87,BOL,Bolivia,AMZ,South America,59,66,54
+2024,87,KGZ,Kyrgyz Republic,ASC,Central Asia,59,67,53
+2024,87,MUS,Mauritius,AFE,Eastern Africa,59,56,62
+2024,87,UGA,Uganda,AFE,Eastern Africa,59,53,64
+2024,94,ALB,Albania,EUZ,Southern Europe,58,60,57
+2024,95,MMR,Myanmar,ASE,South-Eastern Asia,57,52,61
+2024,96,CYP,Cyprus,ASW,Western Asia,56,51,60
+2024,96,XKX,Kosovo,EUZ,Southern Europe,56,51,61
+2024,96,NGA,Nigeria,AFW,Western Africa,56,48,63
+2024,96,TJK,Tajikistan,ASC,Central Asia,56,54,57
+2024,96,TZA,Tanzania,AFE,Eastern Africa,56,48,64
+2024,101,GTM,Guatemala,AMM,Central America,55,57,54
+2024,101,MLI,Mali,AFW,Western Africa,55,46,62
+2024,101,MNE,Montenegro,EUZ,Southern Europe,55,45,64
+2024,101,TGO,Togo,AFW,Western Africa,55,55,54
+2024,105,BEL,Belgium,EUW,Western Europe,54,52,55
+2024,105,GHA,Ghana,AFW,Western Africa,54,58,50
+2024,105,IND,India,ASZ,Southern Asia,54,52,55
+2024,105,URY,Uruguay,AMZ,South America,54,52,56
+2024,109,EGY,Egypt,AFN,Northern Africa,53,65,42
+2024,109,MAC,"Macao SAR, China",ASF,Eastern Asia,53,49,55
+2024,109,LCA,St. Lucia,AMC,Caribbean,53,51,54
+2024,112,BLZ,Belize,AMM,Central America,52,50,53
+2024,112,KWT,Kuwait,ASW,Western Asia,52,47,57
+2024,112,MDV,Maldives,ASZ,Southern Asia,52,56,50
+2024,115,GRC,Greece,EUZ,Southern Europe,51,47,55
+2024,115,QAT,Qatar,ASW,Western Asia,51,52,50
+2024,115,ZAF,South Africa,AFZ,Southern Africa,51,48,54
+2024,115,TTO,Trinidad and Tobago,AMC,Caribbean,51,47,54
+2024,119,BTN,Bhutan,ASZ,Southern Asia,50,50,49
+2024,119,BWA,Botswana,AFZ,Southern Africa,50,42,56
+2024,119,HND,Honduras,AMM,Central America,50,51,48
+2024,119,MOZ,Mozambique,AFE,Eastern Africa,50,50,50
+2024,119,NPL,Nepal,ASZ,Southern Asia,50,52,49
+2024,124,BIH,Bosnia and Herzegovina,EUZ,Southern Europe,49,51,47
+2024,124,GUY,Guyana,AMZ,South America,49,46,51
+2024,124,STP,Sao Tome and Principe,AFM,Middle Africa,49,51,47
+2024,124,LKA,Sri Lanka,ASZ,Southern Asia,49,54,45
+2024,128,TCD,Chad,AFM,Middle Africa,48,46,50
+2024,128,GMB,The Gambia,AFW,Western Africa,48,46,50
+2024,128,VNM,Vietnam,ASE,South-Eastern Asia,48,43,53
+2024,131,CPV,Cabo Verde,AFW,Western Africa,47,49,45
+2024,132,BGD,Bangladesh,ASZ,Southern Asia,46,53,40
+2024,132,GIN,Guinea,AFW,Western Africa,46,51,42
+2024,132,LAO,Lao PDR,ASE,South-Eastern Asia,46,39,52
+2024,132,SYC,Seychelles,AFE,Eastern Africa,46,49,44
+2024,136,ABW,Aruba,AMC,Caribbean,45,47,44
+2024,136,CUB,Cuba,AMC,Caribbean,45,52,40
+2024,136,IRQ,Iraq,ASW,Western Asia,45,41,49
+2024,136,WSM,Samoa,OPI,Pacific Islands,45,50,41
+2024,136,VCT,St. Vincent & Grenadines,AMC,Caribbean,45,40,49
+2024,136,ZWE,Zimbabwe,AFE,Eastern Africa,45,39,50
+2024,142,ETH,Ethiopia,AFE,Eastern Africa,44,45,43
+2024,142,FJI,Fiji,OPI,Pacific Islands,44,49,39
+2024,142,LSO,Lesotho,AFZ,Southern Africa,44,43,44
+2024,145,AFG,Afghanistan,ASZ,Southern Asia,43,40,45
+2024,145,AGO,Angola,AFM,Middle Africa,43,47,39
+2024,145,COK,Cook Islands,OPI,Pacific Islands,43,47,41
+2024,145,NIC,Nicaragua,AMM,Central America,43,47,40
+2024,149,KHM,Cambodia,ASE,South-Eastern Asia,42,40,43
+2024,149,MRT,Mauritania,AFW,Western Africa,42,43,42
+2024,149,PAK,Pakistan,ASZ,Southern Asia,42,49,36
+2024,149,SLE,Sierra Leone,AFW,Western Africa,42,40,43
+2024,153,COM,Comoros,AFE,Eastern Africa,41,28,51
+2024,153,NAM,Namibia,AFZ,Southern Africa,41,31,50
+2024,153,PLW,Palau,OPI,Pacific Islands,41,50,35
+2024,153,TLS,Timor-Leste,ASE,South-Eastern Asia,41,47,35
+2024,157,SOM,Somalia,AFE,Eastern Africa,40,32,46
+2024,157,TON,Tonga,OPI,Pacific Islands,40,46,37
+2024,159,CHN,China,ASF,Eastern Asia,39,48,32
+2024,159,KNA,St. Kitts and Nevis,AMC,Caribbean,39,34,42
+2024,159,VUT,Vanuatu,OPI,Pacific Islands,39,44,35
+2024,162,KIR,Kiribati,OPI,Pacific Islands,38,36,39
+2024,162,MWI,Malawi,AFE,Eastern Africa,38,36,40
+2024,162,SLB,Solomon Islands,OPI,Pacific Islands,38,38,38
+2024,165,COD,"Congo, Dem. Rep.",AFM,Middle Africa,37,36,38
+2024,165,GRD,Grenada,AMC,Caribbean,37,38,37
+2024,165,GNB,Guinea-Bissau,AFW,Western Africa,37,34,39
+2024,165,MHL,Marshall Islands,OPI,Pacific Islands,37,38,37
+2024,165,YEM,Yemen,ASW,Western Asia,37,39,35
+2024,165,ZMB,Zambia,AFE,Eastern Africa,37,37,38
+2024,171,ATG,Antigua and Barbuda,AMC,Caribbean,36,33,39
+2024,171,GAB,Gabon,AFM,Middle Africa,36,30,41
+2024,171,PNG,Papua New Guinea,OPI,Pacific Islands,36,35,37
+2024,174,BRB,Barbados,AMC,Caribbean,35,31,38
+2024,174,DMA,Dominica,AMC,Caribbean,35,28,40
+2024,174,GNQ,Equatorial Guinea,AFM,Middle Africa,35,31,39
+2024,177,SWZ,Eswatini,AFZ,Southern Africa,34,29,38
+2024,177,BHS,The Bahamas,AMC,Caribbean,34,37,32
+2024,177,TUV,Tuvalu,OPI,Pacific Islands,34,34,33
+2024,180,COG,"Congo, Rep.",AFM,Middle Africa,33,27,38
+2024,180,DJI,Djibouti,AFE,Eastern Africa,33,32,35
+2024,180,LBN,Lebanon,ASW,Western Asia,33,27,38
+2024,180,MDG,Madagascar,AFE,Eastern Africa,33,31,35
+2024,180,SMR,San Marino,EUZ,Southern Europe,33,35,32
+2024,185,SLV,El Salvador,AMM,Central America,32,33,32
+2024,186,LBR,Liberia,AFW,Western Africa,31,32,30
+2024,187,DZA,Algeria,AFN,Northern Africa,28,30,27
+2024,187,AIA,Anguilla,AMC,Caribbean,28,25,30
+2024,187,LBY,Libya,AFN,Northern Africa,28,28,28
+2024,187,SYR,Syrian Arab Republic,ASW,Western Asia,28,27,29
+2024,191,HTI,Haiti,AMC,Caribbean,25,26,25
+2024,191,FSM,"Micronesia, Fed. Sts.",OPI,Pacific Islands,25,25,26
+2024,193,NRU,Nauru,OPI,Pacific Islands,24,26,22
+2024,194,MCO,Monaco,EUW,Western Europe,23,25,22
+2024,194,VEN,Venezuela,AMZ,South America,23,23,23
+2024,196,SSD,South Sudan,AFE,Eastern Africa,20,13,25
+2024,197,TKM,Turkmenistan,ASC,Central Asia,19,22,16
+©2026 Open Data Watch - Licensed under a Creative Commons Attribution 4.0 license
+Please cite any uses of these data as: Open Data Watch -- Open Data Inventory http://www.opendatawatch.com
+"December 04, 2026 10:22PM"
+"Database last updated: July 21, 2025"

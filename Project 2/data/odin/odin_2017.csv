@@ -1,0 +1,185 @@
+Year,Rank,Country code,Country,Region Code,Region,Overall,Coverage,Openness
+2017,1,DNK,Denmark,EUN,Northern Europe,81,65,95
+2017,2,NLD,Netherlands,EUW,Western Europe,78,56,98
+2017,2,SWE,Sweden,EUN,Northern Europe,78,68,87
+2017,4,POL,Poland,EUE,Eastern Europe,76,71,80
+2017,5,CAN,Canada,AMN,North America,75,63,86
+2017,5,FIN,Finland,EUN,Northern Europe,75,61,88
+2017,7,NOR,Norway,EUN,Northern Europe,74,71,77
+2017,8,BGR,Bulgaria,EUE,Eastern Europe,73,63,83
+2017,9,MEX,Mexico,AMM,Central America,71,56,85
+2017,10,SVN,Slovenia,EUZ,Southern Europe,70,55,83
+2017,11,EST,Estonia,EUN,Northern Europe,69,60,77
+2017,11,SVK,Slovakia,EUE,Eastern Europe,69,58,79
+2017,11,USA,United States,AMN,North America,69,66,72
+2017,14,AUS,Australia,OAZ,Australia and New Zealand,68,51,84
+2017,14,CZE,Czech Republic,EUE,Eastern Europe,68,64,71
+2017,14,MDA,Moldova,EUE,Eastern Europe,68,55,80
+2017,17,KOR,"Korea, Rep.",ASF,Eastern Asia,66,54,78
+2017,17,LVA,Latvia,EUN,Northern Europe,66,52,79
+2017,17,LTU,Lithuania,EUN,Northern Europe,66,61,70
+2017,20,PRT,Portugal,EUZ,Southern Europe,64,55,72
+2017,20,SGP,Singapore,ASE,South-Eastern Asia,64,55,71
+2017,22,ITA,Italy,EUZ,Southern Europe,63,57,68
+2017,22,MNG,Mongolia,ASF,Eastern Asia,63,53,71
+2017,22,NZL,New Zealand,OAZ,Australia and New Zealand,63,50,76
+2017,25,DEU,Germany,EUW,Western Europe,61,48,73
+2017,25,IRL,Ireland,EUN,Northern Europe,61,47,74
+2017,27,IDN,Indonesia,ASE,South-Eastern Asia,60,61,59
+2017,28,PHL,Philippines,ASE,South-Eastern Asia,59,46,70
+2017,28,ESP,Spain,EUZ,Southern Europe,59,54,63
+2017,30,FRA,France,EUW,Western Europe,58,47,68
+2017,30,HKG,"Hong Kong SAR, China",ASF,Eastern Asia,58,54,60
+2017,30,MUS,Mauritius,AFE,Eastern Africa,58,54,62
+2017,30,MKD,North Macedonia,EUZ,Southern Europe,58,53,62
+2017,34,AUT,Austria,EUW,Western Europe,57,52,61
+2017,34,ISL,Iceland,EUN,Northern Europe,57,45,68
+2017,34,JPN,Japan,ASF,Eastern Asia,57,56,57
+2017,37,GEO,Georgia,ASW,Western Asia,56,54,57
+2017,37,PER,Peru,AMZ,South America,56,53,60
+2017,39,ALB,Albania,EUZ,Southern Europe,55,51,58
+2017,39,ECU,Ecuador,AMZ,South America,55,48,62
+2017,39,HUN,Hungary,EUE,Eastern Europe,55,54,56
+2017,42,ARM,Armenia,ASW,Western Asia,54,52,56
+2017,42,COL,Colombia,AMZ,South America,54,55,53
+2017,42,RWA,Rwanda,AFE,Eastern Africa,54,44,63
+2017,42,GBR,United Kingdom,EUN,Northern Europe,54,47,60
+2017,46,CRI,Costa Rica,AMM,Central America,53,44,60
+2017,46,IND,India,ASZ,Southern Asia,53,47,59
+2017,48,KAZ,Kazakhstan,ASC,Central Asia,52,63,43
+2017,48,CHE,Switzerland,EUW,Western Europe,52,46,58
+2017,50,AZE,Azerbaijan,ASW,Western Asia,51,59,43
+2017,50,CYP,Cyprus,ASW,Western Asia,51,45,56
+2017,50,OMN,Oman,ASW,Western Asia,51,37,64
+2017,50,TUR,Türkiye,ASW,Western Asia,51,43,58
+2017,50,ARE,United Arab Emirates,ASW,Western Asia,51,37,65
+2017,55,BLR,Belarus,EUE,Eastern Europe,50,60,40
+2017,55,RUS,Russian Federation,EUE,Eastern Europe,50,57,43
+2017,57,BEL,Belgium,EUW,Western Europe,49,45,53
+2017,57,KWT,Kuwait,ASW,Western Asia,49,46,51
+2017,59,GRC,Greece,EUZ,Southern Europe,48,41,55
+2017,59,KGZ,Kyrgyz Republic,ASC,Central Asia,48,53,44
+2017,61,ISR,Israel,ASW,Western Asia,47,41,53
+2017,61,LUX,Luxembourg,EUW,Western Europe,47,34,59
+2017,63,URY,Uruguay,AMZ,South America,46,41,51
+2017,64,DOM,Dominican Republic,AMC,Caribbean,45,44,47
+2017,64,JAM,Jamaica,AMC,Caribbean,45,31,57
+2017,64,MYS,Malaysia,ASE,South-Eastern Asia,45,40,49
+2017,64,ZAF,South Africa,AFZ,Southern Africa,45,38,51
+2017,68,XKX,Kosovo,EUZ,Southern Europe,44,44,44
+2017,68,LKA,Sri Lanka,ASZ,Southern Asia,44,46,42
+2017,70,BWA,Botswana,AFZ,Southern Africa,43,37,49
+2017,70,HRV,Croatia,EUZ,Southern Europe,43,43,43
+2017,70,PSE,Palestine,ASW,Western Asia,43,46,41
+2017,73,BOL,Bolivia,AMZ,South America,42,33,50
+2017,73,CHN,China,ASF,Eastern Asia,42,44,40
+2017,73,MLT,Malta,EUZ,Southern Europe,42,35,46
+2017,73,UGA,Uganda,AFE,Eastern Africa,42,38,45
+2017,73,UKR,Ukraine,EUE,Eastern Europe,42,47,37
+2017,78,LIE,Liechtenstein,EUW,Western Europe,41,39,43
+2017,78,TWN,Taiwan,ASF,Eastern Asia,41,35,46
+2017,78,TJK,Tajikistan,ASC,Central Asia,41,36,46
+2017,81,BRA,Brazil,AMZ,South America,40,41,38
+2017,81,MMR,Myanmar,ASE,South-Eastern Asia,40,32,46
+2017,81,SEN,Senegal,AFW,Western Africa,40,38,42
+2017,84,BTN,Bhutan,ASZ,Southern Asia,39,46,33
+2017,84,EGY,Egypt,AFN,Northern Africa,39,47,32
+2017,86,ARG,Argentina,AMZ,South America,38,38,37
+2017,86,JOR,Jordan,ASW,Western Asia,38,37,39
+2017,86,MAC,"Macao SAR, China",ASF,Eastern Asia,38,34,42
+2017,86,MDV,Maldives,ASZ,Southern Asia,38,34,40
+2017,86,MNE,Montenegro,EUZ,Southern Europe,38,40,36
+2017,86,NGA,Nigeria,AFW,Western Africa,38,43,33
+2017,86,PAN,Panama,AMM,Central America,38,39,36
+2017,86,QAT,Qatar,ASW,Western Asia,38,40,36
+2017,94,BGD,Bangladesh,ASZ,Southern Asia,37,39,36
+2017,94,GIN,Guinea,AFW,Western Africa,37,37,36
+2017,94,KEN,Kenya,AFE,Eastern Africa,37,41,32
+2017,94,LBR,Liberia,AFW,Western Africa,37,35,38
+2017,94,WSM,Samoa,OPI,Pacific Islands,37,35,40
+2017,94,SRB,Serbia,EUZ,Southern Europe,37,36,39
+2017,94,TUN,Tunisia,AFN,Northern Africa,37,37,37
+2017,101,CMR,Cameroon,AFM,Middle Africa,36,36,35
+2017,101,MLI,Mali,AFW,Western Africa,36,35,38
+2017,101,PRY,Paraguay,AMZ,South America,36,41,31
+2017,101,VNM,Vietnam,ASE,South-Eastern Asia,36,31,41
+2017,105,BLZ,Belize,AMM,Central America,35,34,35
+2017,105,BIH,Bosnia and Herzegovina,EUZ,Southern Europe,35,37,33
+2017,105,CUB,Cuba,AMC,Caribbean,35,41,30
+2017,105,SLV,El Salvador,AMM,Central America,35,34,36
+2017,105,GHA,Ghana,AFW,Western Africa,35,37,32
+2017,105,HND,Honduras,AMM,Central America,35,34,35
+2017,105,IRN,"Iran, Islamic Rep.",ASZ,Southern Asia,35,40,30
+2017,105,NER,Niger,AFW,Western Africa,35,37,33
+2017,105,ROU,Romania,EUE,Eastern Europe,35,35,36
+2017,105,SYC,Seychelles,AFE,Eastern Africa,35,36,35
+2017,105,SUR,Suriname,AMZ,South America,35,34,35
+2017,116,MRT,Mauritania,AFW,Western Africa,34,33,35
+2017,116,NPL,Nepal,ASZ,Southern Asia,34,35,32
+2017,116,PAK,Pakistan,ASZ,Southern Asia,34,40,28
+2017,119,LBN,Lebanon,ASW,Western Asia,33,32,35
+2017,119,MWI,Malawi,AFE,Eastern Africa,33,29,36
+2017,119,SLE,Sierra Leone,AFW,Western Africa,33,33,33
+2017,119,TZA,Tanzania,AFE,Eastern Africa,33,36,31
+2017,119,THA,Thailand,ASE,South-Eastern Asia,33,39,28
+2017,124,BDI,Burundi,AFE,Eastern Africa,32,35,29
+2017,124,LSO,Lesotho,AFZ,Southern Africa,32,24,40
+2017,124,NIC,Nicaragua,AMM,Central America,32,34,30
+2017,127,DZA,Algeria,AFN,Northern Africa,31,33,29
+2017,127,GTM,Guatemala,AMM,Central America,31,31,32
+2017,127,VEN,Venezuela,AMZ,South America,31,32,30
+2017,130,BFA,Burkina Faso,AFW,Western Africa,30,31,28
+2017,130,CHL,Chile,AMZ,South America,30,36,24
+2017,130,COG,"Congo, Rep.",AFM,Middle Africa,30,26,33
+2017,130,SAU,The Kingdom of Saudi Arabia,ASW,Western Asia,30,31,29
+2017,134,AND,Andorra,EUZ,Southern Europe,29,24,32
+2017,134,FJI,Fiji,OPI,Pacific Islands,29,27,31
+2017,134,MAR,Morocco,AFN,Northern Africa,29,33,25
+2017,134,SLB,Solomon Islands,OPI,Pacific Islands,29,27,30
+2017,134,BHS,The Bahamas,AMC,Caribbean,29,28,29
+2017,139,ETH,Ethiopia,AFE,Eastern Africa,28,31,26
+2017,139,GNB,Guinea-Bissau,AFW,Western Africa,28,22,33
+2017,139,MOZ,Mozambique,AFE,Eastern Africa,28,35,22
+2017,139,VCT,St. Vincent & Grenadines,AMC,Caribbean,28,30,27
+2017,139,TTO,Trinidad and Tobago,AMC,Caribbean,28,20,36
+2017,139,VUT,Vanuatu,OPI,Pacific Islands,28,27,28
+2017,145,GMB,The Gambia,AFW,Western Africa,27,26,27
+2017,145,ZWE,Zimbabwe,AFE,Eastern Africa,27,28,26
+2017,147,DJI,Djibouti,AFE,Eastern Africa,26,23,29
+2017,147,IRQ,Iraq,ASW,Western Asia,26,28,25
+2017,147,NAM,Namibia,AFZ,Southern Africa,26,26,27
+2017,147,TLS,Timor-Leste,ASE,South-Eastern Asia,26,30,22
+2017,151,KHM,Cambodia,ASE,South-Eastern Asia,25,21,29
+2017,151,KIR,Kiribati,OPI,Pacific Islands,25,22,27
+2017,151,TGO,Togo,AFW,Western Africa,25,22,27
+2017,154,COD,"Congo, Dem. Rep.",AFM,Middle Africa,24,23,24
+2017,155,CIV,Cote d'Ivoire,AFW,Western Africa,23,19,27
+2017,155,GUY,Guyana,AMZ,South America,23,24,22
+2017,155,LAO,Lao PDR,ASE,South-Eastern Asia,23,23,23
+2017,155,MHL,Marshall Islands,OPI,Pacific Islands,23,21,25
+2017,155,ZMB,Zambia,AFE,Eastern Africa,23,27,20
+2017,160,AFG,Afghanistan,ASZ,Southern Asia,22,22,22
+2017,160,FSM,"Micronesia, Fed. Sts.",OPI,Pacific Islands,22,22,22
+2017,160,STP,Sao Tome and Principe,AFM,Middle Africa,22,17,25
+2017,163,AGO,Angola,AFM,Middle Africa,21,18,23
+2017,163,SSD,South Sudan,AFE,Eastern Africa,21,15,25
+2017,165,CPV,Cabo Verde,AFW,Western Africa,20,19,21
+2017,165,LCA,St. Lucia,AMC,Caribbean,20,23,17
+2017,167,UZB,Uzbekistan,ASC,Central Asia,18,18,18
+2017,168,GAB,Gabon,AFM,Middle Africa,17,13,21
+2017,168,SYR,Syrian Arab Republic,ASW,Western Asia,17,17,17
+2017,170,PNG,Papua New Guinea,OPI,Pacific Islands,16,15,17
+2017,170,TKM,Turkmenistan,ASC,Central Asia,16,13,18
+2017,172,BEN,Benin,AFW,Western Africa,15,14,17
+2017,172,SDN,Sudan,AFN,Northern Africa,15,16,14
+2017,174,LBY,Libya,AFN,Northern Africa,14,20,8
+2017,175,HTI,Haiti,AMC,Caribbean,13,14,12
+2017,176,AIA,Anguilla,AMC,Caribbean,11,11,12
+2017,177,SWZ,Eswatini,AFZ,Southern Africa,7,6,8
+2017,178,MDG,Madagascar,AFE,Eastern Africa,6,8,5
+2017,178,SOM,Somalia,AFE,Eastern Africa,6,5,6
+2017,180,TCD,Chad,AFM,Middle Africa,3,2,5
+©2026 Open Data Watch - Licensed under a Creative Commons Attribution 4.0 license
+Please cite any uses of these data as: Open Data Watch -- Open Data Inventory http://www.opendatawatch.com
+"December 04, 2026 10:22PM"
+"Database last updated: July 21, 2025"

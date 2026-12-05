@@ -1,0 +1,130 @@
+Year,Rank,Country code,Country,Region Code,Region,Overall,Coverage,Openness
+2015,1,MEX,Mexico,AMM,Central America,70,65,74
+2015,2,MDA,Moldova,EUE,Eastern Europe,68,69,68
+2015,3,MNG,Mongolia,ASF,Eastern Asia,67,69,65
+2015,4,RWA,Rwanda,AFE,Eastern Africa,61,50,71
+2015,5,GEO,Georgia,ASW,Western Asia,60,63,57
+2015,6,CHN,China,ASF,Eastern Asia,57,70,46
+2015,7,RUS,Russian Federation,EUE,Eastern Europe,55,62,49
+2015,8,TUR,Türkiye,ASW,Western Asia,54,61,47
+2015,9,ARM,Armenia,ASW,Western Asia,53,57,49
+2015,10,CUB,Cuba,AMC,Caribbean,51,69,36
+2015,11,SRB,Serbia,EUZ,Southern Europe,49,40,57
+2015,12,TUN,Tunisia,AFN,Northern Africa,48,31,62
+2015,12,UKR,Ukraine,EUE,Eastern Europe,48,53,44
+2015,12,VNM,Vietnam,ASE,South-Eastern Asia,48,48,47
+2015,15,AZE,Azerbaijan,ASW,Western Asia,47,63,34
+2015,15,ROU,Romania,EUE,Eastern Europe,47,57,38
+2015,17,BGR,Bulgaria,EUE,Eastern Europe,46,57,36
+2015,17,IND,India,ASZ,Southern Asia,46,60,35
+2015,17,MWI,Malawi,AFE,Eastern Africa,46,54,38
+2015,17,PER,Peru,AMZ,South America,46,53,39
+2015,21,PAN,Panama,AMM,Central America,45,61,30
+2015,21,LKA,Sri Lanka,ASZ,Southern Asia,45,62,31
+2015,23,BRA,Brazil,AMZ,South America,44,49,39
+2015,24,COL,Colombia,AMZ,South America,43,52,35
+2015,24,PHL,Philippines,ASE,South-Eastern Asia,43,60,29
+2015,26,DOM,Dominican Republic,AMC,Caribbean,41,58,27
+2015,26,IDN,Indonesia,ASE,South-Eastern Asia,41,56,28
+2015,28,JOR,Jordan,ASW,Western Asia,40,52,30
+2015,28,XKX,Kosovo,EUZ,Southern Europe,40,49,32
+2015,28,SDN,Sudan,AFN,Northern Africa,40,38,42
+2015,28,UGA,Uganda,AFE,Eastern Africa,40,51,31
+2015,32,ALB,Albania,EUZ,Southern Europe,39,48,32
+2015,32,NGA,Nigeria,AFW,Western Africa,39,51,28
+2015,32,SEN,Senegal,AFW,Western Africa,39,50,28
+2015,32,ZAF,South Africa,AFZ,Southern Africa,39,52,27
+2015,36,CHL,Chile,AMZ,South America,38,50,27
+2015,37,AFG,Afghanistan,ASZ,Southern Asia,37,58,20
+2015,37,ARG,Argentina,AMZ,South America,37,50,26
+2015,37,BOL,Bolivia,AMZ,South America,37,38,35
+2015,37,EGY,Egypt,AFN,Northern Africa,37,44,30
+2015,37,KGZ,Kyrgyz Republic,ASC,Central Asia,37,54,23
+2015,42,BLR,Belarus,EUE,Eastern Europe,36,58,18
+2015,42,BTN,Bhutan,ASZ,Southern Asia,36,56,20
+2015,42,CIV,Cote d'Ivoire,AFW,Western Africa,36,39,33
+2015,42,KEN,Kenya,AFE,Eastern Africa,36,49,25
+2015,42,TJK,Tajikistan,ASC,Central Asia,36,47,26
+2015,42,SAU,The Kingdom of Saudi Arabia,ASW,Western Asia,36,42,31
+2015,42,TGO,Togo,AFW,Western Africa,36,37,34
+2015,49,BGD,Bangladesh,ASZ,Southern Asia,35,57,16
+2015,49,CPV,Cabo Verde,AFW,Western Africa,35,48,23
+2015,49,IRN,"Iran, Islamic Rep.",ASZ,Southern Asia,35,47,25
+2015,49,GMB,The Gambia,AFW,Western Africa,35,42,28
+2015,49,YEM,Yemen,ASW,Western Asia,35,42,28
+2015,54,MKD,North Macedonia,EUZ,Southern Europe,34,24,43
+2015,55,HND,Honduras,AMM,Central America,33,42,25
+2015,55,NPL,Nepal,ASZ,Southern Asia,33,52,17
+2015,57,LSO,Lesotho,AFZ,Southern Africa,32,41,24
+2015,57,MDV,Maldives,ASZ,Southern Asia,32,49,20
+2015,57,MAR,Morocco,AFN,Northern Africa,32,54,12
+2015,57,PSE,Palestine,ASW,Western Asia,32,51,16
+2015,57,URY,Uruguay,AMZ,South America,32,44,22
+2015,62,GHA,Ghana,AFW,Western Africa,31,45,19
+2015,62,LBR,Liberia,AFW,Western Africa,31,38,25
+2015,62,SSD,South Sudan,AFE,Eastern Africa,31,33,29
+2015,65,KAZ,Kazakhstan,ASC,Central Asia,30,46,17
+2015,65,MUS,Mauritius,AFE,Eastern Africa,30,37,25
+2015,65,PAK,Pakistan,ASZ,Southern Asia,30,46,17
+2015,68,GTM,Guatemala,AMM,Central America,29,38,21
+2015,69,LBN,Lebanon,ASW,Western Asia,28,33,23
+2015,69,MLI,Mali,AFW,Western Africa,28,41,16
+2015,69,NIC,Nicaragua,AMM,Central America,28,37,20
+2015,72,BLZ,Belize,AMM,Central America,27,41,15
+2015,72,KHM,Cambodia,ASE,South-Eastern Asia,27,39,16
+2015,72,CMR,Cameroon,AFM,Middle Africa,27,45,11
+2015,72,GUY,Guyana,AMZ,South America,27,35,20
+2015,72,MRT,Mauritania,AFW,Western Africa,27,33,21
+2015,72,MNE,Montenegro,EUZ,Southern Europe,27,35,20
+2015,72,PRY,Paraguay,AMZ,South America,27,50,8
+2015,72,LCA,St. Lucia,AMC,Caribbean,27,48,11
+2015,72,THA,Thailand,ASE,South-Eastern Asia,27,35,20
+2015,81,BWA,Botswana,AFZ,Southern Africa,25,44,9
+2015,81,BFA,Burkina Faso,AFW,Western Africa,25,44,9
+2015,81,ETH,Ethiopia,AFE,Eastern Africa,25,39,12
+2015,81,SLE,Sierra Leone,AFW,Western Africa,25,39,14
+2015,85,ECU,Ecuador,AMZ,South America,24,32,18
+2015,85,FJI,Fiji,OPI,Pacific Islands,24,32,16
+2015,85,GIN,Guinea,AFW,Western Africa,24,41,9
+2015,85,VCT,St. Vincent & Grenadines,AMC,Caribbean,24,30,20
+2015,85,TZA,Tanzania,AFE,Eastern Africa,24,40,11
+2015,85,ZWE,Zimbabwe,AFE,Eastern Africa,24,45,5
+2015,91,BEN,Benin,AFW,Western Africa,23,36,13
+2015,91,JAM,Jamaica,AMC,Caribbean,23,33,14
+2015,91,MOZ,Mozambique,AFE,Eastern Africa,23,37,11
+2015,94,SLV,El Salvador,AMM,Central America,22,31,14
+2015,94,LAO,Lao PDR,ASE,South-Eastern Asia,22,37,8
+2015,94,NER,Niger,AFW,Western Africa,22,36,9
+2015,97,GNB,Guinea-Bissau,AFW,Western Africa,21,27,16
+2015,97,MYS,Malaysia,ASE,South-Eastern Asia,21,30,14
+2015,97,VEN,Venezuela,AMZ,South America,21,26,17
+2015,100,DZA,Algeria,AFN,Northern Africa,20,29,12
+2015,100,BIH,Bosnia and Herzegovina,EUZ,Southern Europe,20,34,9
+2015,100,COG,"Congo, Rep.",AFM,Middle Africa,20,32,10
+2015,100,VUT,Vanuatu,OPI,Pacific Islands,20,36,6
+2015,104,BDI,Burundi,AFE,Eastern Africa,19,32,8
+2015,104,FSM,"Micronesia, Fed. Sts.",OPI,Pacific Islands,19,36,6
+2015,104,NAM,Namibia,AFZ,Southern Africa,19,30,10
+2015,104,SLB,Solomon Islands,OPI,Pacific Islands,19,29,10
+2015,108,MDG,Madagascar,AFE,Eastern Africa,18,29,9
+2015,108,WSM,Samoa,OPI,Pacific Islands,18,27,9
+2015,110,TCD,Chad,AFM,Middle Africa,17,28,7
+2015,110,MHL,Marshall Islands,OPI,Pacific Islands,17,31,7
+2015,110,ZMB,Zambia,AFE,Eastern Africa,17,30,5
+2015,113,AGO,Angola,AFM,Middle Africa,16,24,9
+2015,113,TLS,Timor-Leste,ASE,South-Eastern Asia,16,29,5
+2015,115,COD,"Congo, Dem. Rep.",AFM,Middle Africa,14,23,7
+2015,115,GAB,Gabon,AFM,Middle Africa,14,22,7
+2015,117,AIA,Anguilla,AMC,Caribbean,12,18,7
+2015,117,KIR,Kiribati,OPI,Pacific Islands,12,20,7
+2015,119,PNG,Papua New Guinea,OPI,Pacific Islands,11,19,4
+2015,119,STP,Sao Tome and Principe,AFM,Middle Africa,11,21,4
+2015,121,TKM,Turkmenistan,ASC,Central Asia,9,19,0
+2015,122,DJI,Djibouti,AFE,Eastern Africa,7,15,1
+2015,122,SWZ,Eswatini,AFZ,Southern Africa,7,6,7
+2015,124,HTI,Haiti,AMC,Caribbean,4,5,3
+2015,125,UZB,Uzbekistan,ASC,Central Asia,3,6,1
+©2026 Open Data Watch - Licensed under a Creative Commons Attribution 4.0 license
+Please cite any uses of these data as: Open Data Watch -- Open Data Inventory http://www.opendatawatch.com
+"December 04, 2026 10:22PM"
+"Database last updated: July 21, 2025"

@@ -13,8 +13,11 @@ project:
     - file: index.md
     - file: lecture_16_example.ipynb
     - file: Project 1/project_1_sanchez.ipynb
+      title: "Project 1: Exploring transparency across countries and years"
     - file: Project 2/project_2.ipynb
+      title: "Project 2: Validating the Visible States Index with ODIN"
     - file: Project 3/project_3.ipynb
+      title: "Project 3: Do better-governed countries report more to the UN?"
     
 site:
   template: book-theme
